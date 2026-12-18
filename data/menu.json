@@ -1,0 +1,19 @@
+{
+  "headline": "KINOGO TV",
+  "menu": [
+    {
+      "icon": "movie",
+      "label": "Открыть Kinogo",
+      "data": "https://darkestangel47.github.io/kinogo-msx-tv/data/home.json"
+    },
+    {
+      "type": "separator",
+      "label": "Информация"
+    },
+    {
+      "icon": "info",
+      "label": "О проекте",
+      "data": "https://darkestangel47.github.io/kinogo-msx-tv/data/about.json"
+    }
+  ]
+}

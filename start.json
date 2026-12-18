@@ -1,0 +1,8 @@
+{
+  "name": "KINOGO TV",
+  "version": "1.0.0",
+  "parameter": "menu:https://darkestangel47.github.io/kinogo-msx-tv/data/menu.json",
+  "launcher": {
+    "icon": "movie"
+  }
+}

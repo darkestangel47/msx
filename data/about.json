@@ -1,0 +1,22 @@
+{
+  "type": "list",
+  "headline": "О проекте",
+  "pages": [
+    {
+      "items": [
+        {
+          "type": "space",
+          "layout": "0,0,12,3",
+          "headline": "KINOGO TV",
+          "text": "TV-оболочка для Media Station X. Выберите «Открыть Kinogo», чтобы перейти на сайт."
+        },
+        {
+          "type": "button",
+          "layout": "0,4,4,1",
+          "title": "Назад к Kinogo",
+          "action": "content:https://darkestangel47.github.io/kinogo-msx-tv/data/home.json"
+        }
+      ]
+    }
+  ]
+}

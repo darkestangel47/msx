@@ -1,0 +1,18 @@
+{
+  "type": "list",
+  "headline": "KINOGO TV",
+  "pages": [
+    {
+      "items": [
+        {
+          "type": "teaser",
+          "layout": "0,0,12,4",
+          "title": "Открыть Kinogo",
+          "titleFooter": "Фильмы и сериалы онлайн",
+          "color": "msx-glass",
+          "action": "link:https://kinogo.online/"
+        }
+      ]
+    }
+  ]
+}
