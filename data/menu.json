@@ -4,7 +4,7 @@
     {
       "icon": "movie",
       "label": "Открыть Kinogo",
-      "data": "https://darkestangel47.github.io/kinogo-msx-tv/data/home.json"
+      "data": "https://darkestangel47.github.io/msx/data/home.json"
     },
     {
       "type": "separator",
@@ -13,7 +13,7 @@
     {
       "icon": "info",
       "label": "О проекте",
-      "data": "https://darkestangel47.github.io/kinogo-msx-tv/data/about.json"
+      "data": "https://darkestangel47.github.io/msx/data/about.json"
     }
   ]
 }
