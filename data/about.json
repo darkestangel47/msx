@@ -14,7 +14,7 @@
           "type": "button",
           "layout": "0,4,4,1",
           "title": "Назад к Kinogo",
-          "action": "content:https://darkestangel47.github.io/kinogo-msx-tv/data/home.json"
+          "action": "content:https://darkestangel47.github.io/msx/data/home.json"
         }
       ]
     }
